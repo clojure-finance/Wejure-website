@@ -3,7 +3,7 @@
             [cryogen-core.plugins :refer [load-plugins]]))
 
 (defn -main
-  "Builds the site into public/ (`lein run` or `clojure -M:build`). Unlike
+  "Builds the site into public/ (`clojure -M:build`). Unlike
   Cryogen's `compile-assets-timed`, which prints errors and carries on, a
   failed build exits with status 1, so the deploy workflow stops instead of
   publishing a broken site."

@@ -7,7 +7,7 @@ Link to website: [https://clojure-finance.github.io/Wejure-website/](https://clo
 ## Requirements
 
 - Java
-- the Clojure CLI or Leiningen
+- the Clojure CLI
 - to retake the screenshots: Node.js and a WeJure checkout next to this repo (`../wejure`)
 
 ## Development
@@ -18,12 +18,10 @@ To start a local server at http://localhost:3000/Wejure-website/ that rebuilds o
 clojure -X:serve
 ```
 
-or `lein serve`.
-
 To build the site once into `public/Wejure-website/`, then check its internal links and anchors:
 
 ```
-clojure -M:build        # or: lein run
+clojure -M:build
 python3 dev/check_links.py public/Wejure-website
 ```
 
@@ -57,4 +55,4 @@ The script signs up three users, posts and builds a community, so it needs a ser
 
 ## Deployment
 
-Every push to `main` runs the Publish workflow (`.github/workflows/main.yml`), which builds the site with Leiningen and pushes it to the `gh-pages` branch, from which GitHub Pages serves it. Dependencies needed by that build go in `project.clj`.
+Every push to `main` runs the Publish workflow (`.github/workflows/main.yml`), which builds the site with the Clojure CLI and pushes it to the `gh-pages` branch, from which GitHub Pages serves it. Dependencies needed by that build go in `deps.edn`.
