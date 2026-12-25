@@ -12,7 +12,7 @@ This page walks through WeJure once it is running at [http://localhost:8020](htt
 Click **Sign Up** on the start page and fill in:
 
 - a username of 3–20 characters: letters, digits and underscores only
-- a password of 8–20 characters, entered twice
+- a password of 8–30 characters, entered twice
 - a profile picture, if you like
 
 Signing up also logs you in. Later, log in with the same username and password. That works from any device that reaches the same relays, since your secret key is stored on them, encrypted with your password. A forgotten password cannot be reset.
