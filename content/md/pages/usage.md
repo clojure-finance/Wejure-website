@@ -15,7 +15,7 @@ Click **Sign Up** on the start page and fill in:
 - a password of 8–20 characters, entered twice
 - a profile picture, if you like
 
-After signing up, log in with the same username and password. That works from any device that reaches the same relays, since your secret key is stored on them, encrypted with your password. A forgotten password cannot be reset.
+Signing up also logs you in. Later, log in with the same username and password. That works from any device that reaches the same relays, since your secret key is stored on them, encrypted with your password. A forgotten password cannot be reset.
 
 You stay logged in in that browser tab, also when you reload it. A new tab needs a new login, and closing the tab logs you out. **Logout** in the top bar logs you out right away and deletes what the browser has cached for your account.
 
@@ -27,7 +27,7 @@ Once logged in, the top bar holds:
 - the search box (see [Search](#search))
 - your username and profile picture, which lead to your profile
 - **Communities**, which opens your communities
-- **Message**, which opens your messages (on the messages page it becomes **Main Page**)
+- **Message**, which opens your messages and shows how many are unread (on the messages page it becomes **Main Page**)
 - **Logout**
 
 ## Feed and posts
@@ -59,6 +59,8 @@ The button next to the search box switches between **User** and **Post** search;
 ## Messages
 
 Click **Message** in the top bar to open your messages. Your contacts are everyone you follow plus everyone who has written to you, with the most recent conversation first. Pick a contact, type, and press Enter or click **Send**. New messages appear as they arrive.
+
+A blue number beside a contact counts their unread messages. Opening the conversation marks them as read, on your other devices too. Your contacts are not told: WeJure has no read receipts.
 
 Messages are end-to-end encrypted: only you and your contact can read them, and relays cannot even tell who sent them.
 

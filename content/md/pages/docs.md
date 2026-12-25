@@ -23,6 +23,7 @@ Social networks such as Twitter, Facebook or Instagram are centralized: a single
 - **Direct messages** follow NIP-17: each message is signed by its sender, encrypted for the recipient, and wrapped in an event from a throwaway key with a blurred time. Relays see that someone received something, but not from whom and not what.
 - **Private communities** are encrypted end to end. Relays see neither the community nor who writes nor the topics, and removed members cannot read what comes after. [Communities](../communities/#how-communities-work) explains how.
 - **Blocking** uses a mute list (NIP-51) whose entries are encrypted to its owner, so nobody can see who blocks whom.
+- **What you have read** is stored on the relays, encrypted to you, so your devices agree on what is unread. Relays see that you read something, but not what or whose.
 - **The device cache**, the copies the browser keeps, is encrypted with a key derived from your account key and is unreadable without your password. Logging out deletes it.
 - **Your password** protects your secret key on the relays, where anyone can try to guess it offline: choose a strong one.
 - **Public data**: profiles, posts, follows, the lists of relays and media servers each account uses, and everything in open communities.
@@ -41,9 +42,10 @@ A mobile app is in early development, also in ClojureScript: shadow-cljs and Rea
 
 - log in with an account made in the web app;
 - show your feed, newest first, with older posts as you scroll and new ones as they are published, but no pictures yet;
+- read and send direct messages, and find someone by username to write to;
 - log out.
 
-Everything else, from posting to messages and communities, still needs the web app. The mobile app has not been released yet.
+Everything else, from signing up to posting and communities, still needs the web app. The mobile app has not been released yet.
 
 ## Status and limitations
 

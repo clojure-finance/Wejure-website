@@ -33,6 +33,8 @@ The community page has three columns: the channels, the topics of the selected c
 
 To write, either select a topic, or, with **All topics** selected, type a new topic name in the **Topic** box. Then type your message and press Enter or click **Send**. A channel opens at its newest messages; scroll up or click **Load older messages** for older ones. A **+** after a topic's count means the channel has older messages not loaded yet, which may add to it.
 
+Blue numbers count unread messages: per community on the Communities page, and per channel and topic on a community's page. Opening a topic marks it as read once you have reached its newest message; **All topics** marks nothing, and **Mark all as read** clears the whole channel. What was written before you joined counts as read. All your devices share what you have read.
+
 Your own messages have a **Delete** button. Moderators and above can **Hide** other people's messages.
 
 Admins and owners create channels in **Settings**, under **Channels**. Each channel has two settings:
