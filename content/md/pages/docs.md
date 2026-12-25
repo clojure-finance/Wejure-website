@@ -52,6 +52,7 @@ Everything else, from signing up to posting and communities, still needs the web
 WeJure is under development. Not built yet:
 
 - unblocking a user;
+- changing who is in a private channel after creating it;
 - account recovery: a forgotten password means a lost account, and there is no way to change your password, username or profile picture;
 - deleting pictures: deleting a post leaves its picture on the media servers;
 - paging for direct messages: a new device fetches all of them the first time;
