@@ -2,6 +2,14 @@
 <urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>
 <url>
 <loc>
+https://clojure-finance.github.io/Wejure-website/404.html
+</loc>
+<lastmod>
+2026-12-25
+</lastmod>
+</url>
+<url>
+<loc>
 https://clojure-finance.github.io/Wejure-website/index.html
 </loc>
 <lastmod>
@@ -18,7 +26,7 @@ https://clojure-finance.github.io/Wejure-website/archives/index.html
 </url>
 <url>
 <loc>
-https://clojure-finance.github.io/Wejure-website/404.html
+https://clojure-finance.github.io/Wejure-website/tags/index.html
 </loc>
 <lastmod>
 2026-12-25
@@ -51,14 +59,6 @@ https://clojure-finance.github.io/Wejure-website/pages-output/example/index.html
 <url>
 <loc>
 https://clojure-finance.github.io/Wejure-website/pages-output/docs/index.html
-</loc>
-<lastmod>
-2026-12-25
-</lastmod>
-</url>
-<url>
-<loc>
-https://clojure-finance.github.io/Wejure-website/tags/index.html
 </loc>
 <lastmod>
 2026-12-25
